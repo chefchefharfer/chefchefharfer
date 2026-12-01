@@ -369,6 +369,80 @@ i.ti svg{width:1em;height:1em;display:block}
 .spinner{width:44px;height:44px;border:3px solid var(--crema2);border-top-color:var(--chipotle);border-radius:50%;animation:gira .8s linear infinite}
 .leaflet-container{z-index:1;font-family:var(--sans)}
 
+
+/* ================= v3: productos primero ================= */
+.fab{display:none!important}
+.hero{padding:calc(92px + 1vh) clamp(14px,5vw,64px) clamp(28px,5vh,56px);max-width:1320px;margin:0 auto}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(18px,4vw,56px);align-items:stretch}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(32px,4.4vw,62px);line-height:1;margin:10px 0 10px;letter-spacing:-.3px}
+.hero h1 em{color:var(--chipotle)}
+.hero-sub{color:var(--gris);font-size:clamp(13.5px,1.1vw,16px);line-height:1.55;max-width:500px}
+.hero .estado{margin-top:12px}
+.tcards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.tcard{background:var(--papel);border:1px solid var(--borde);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 10px 30px rgba(35,31,32,.06)}
+.tc-img{aspect-ratio:4/3;background:#000;position:relative;overflow:hidden}
+.tc-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.tcard:hover .tc-img img{transform:scale(1.05)}
+.tc-tag{position:absolute;left:10px;top:10px;background:var(--lima);color:var(--carbon);font-size:10px;font-weight:700;padding:3px 9px;border-radius:20px;text-transform:uppercase;letter-spacing:.3px}
+.tc-body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:2px;flex:1}
+.tc-body b{font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.05}
+.tc-body small{font-size:12px;color:var(--gris)}
+.tc-precio{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 6px;margin:8px 0 12px}
+.tc-precio strong{font-size:30px;font-weight:800;color:var(--chipotle);line-height:1}
+.tc-precio span{font-size:11.5px;color:var(--gris)}
+.btn-agregar{margin-top:auto;border:none;border-radius:30px;background:var(--chipotle);color:#fff;font-weight:700;font-size:14px;padding:12px;display:flex;align-items:center;justify-content:center;gap:6px;width:100%;transition:background .2s,transform .12s}
+.btn-agregar:hover{background:var(--chipotle-osc)}
+.btn-agregar:active{transform:scale(.96)}
+.stepper{margin-top:auto;display:flex;align-items:center;justify-content:space-between;background:var(--carbon);color:var(--crema);border-radius:30px;padding:4px;animation:pop .25s}
+@keyframes pop{from{transform:scale(.92)}to{transform:none}}
+.stepper button{width:38px;height:38px;border-radius:50%;border:none;background:rgba(244,237,226,.14);color:inherit;font-size:16px;display:flex;align-items:center;justify-content:center}
+.stepper button:active{background:var(--naranja);color:var(--carbon)}
+.stepper span{font-weight:800;font-size:16px}
+.postre .postre-pie{padding-top:6px;margin-top:auto}
+.postre .btn-agregar,.postre .stepper{margin-top:10px}
+.postre .btn-agregar{padding:10px;font-size:13px}
+.postre .stepper button{width:34px;height:34px}
+.atajos{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.atajos a{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:8px 14px;border-radius:30px;background:rgba(35,31,32,.06);cursor:pointer;text-decoration:none;color:var(--carbon)}
+.atajos a:hover{background:var(--naranja)}
+.arma{background:radial-gradient(120% 90% at 50% 70%, #C9472B 0%, var(--chipotle) 45%, var(--chipotle-osc) 100%);border-radius:28px;color:var(--crema);padding:18px 18px 16px;display:flex;flex-direction:column;position:relative;overflow:hidden;min-height:100%}
+.arma::after{content:"";position:absolute;inset:0;opacity:.18;background-image:radial-gradient(rgba(255,255,255,.35) 1px, transparent 1.2px);background-size:22px 22px;mix-blend-mode:soft-light;pointer-events:none}
+.arma-cab{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:2}
+.arma-cab .eyebrow{color:var(--naranja)}
+.arma-rep{width:36px;height:36px;border-radius:50%;border:1px solid rgba(244,237,226,.35);background:transparent;color:var(--crema);display:flex;align-items:center;justify-content:center;font-size:16px}
+.arma-rep:hover{background:rgba(255,255,255,.1)}
+.arma .lonche-box{position:relative;left:auto;top:auto;width:min(100%,540px);margin:auto;transform:none;padding:9% 3% 5%;z-index:1}
+.arma .sombra{bottom:2%}
+.arma-pie{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:10px}
+.arma .paso-cap{position:static;transform:none;display:block;opacity:1;width:100%;max-width:400px;background:rgba(35,31,32,.35)}
+.paso-cap.cambia{animation:cap .45s}
+@keyframes cap{from{opacity:.2;transform:translateY(6px)}to{opacity:1;transform:none}}
+.arma .puntos{position:static;transform:none;opacity:1}
+.oscura .btn-grande{display:flex}
+.barra-pedido{position:fixed;left:50%;bottom:calc(12px + env(safe-area-inset-bottom));transform:translate(-50%,140%);width:min(calc(100% - 24px),560px);z-index:70;display:flex;align-items:center;gap:8px;background:var(--carbon);color:var(--crema);border-radius:40px;padding:7px;box-shadow:0 16px 40px rgba(0,0,0,.35);transition:transform .35s cubic-bezier(.3,1.3,.5,1)}
+.barra-pedido.ver{transform:translate(-50%,0)}
+.barra-pedido.salta .bp-ico{animation:salta .5s}
+.bp-info{flex:1;min-width:0;display:flex;align-items:center;gap:10px;background:none;border:none;color:inherit;text-align:left;padding-left:6px}
+.bp-ico{position:relative;width:40px;height:40px;border-radius:50%;background:rgba(244,237,226,.12);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
+.bp-ico em{position:absolute;top:-4px;right:-4px;min-width:20px;height:20px;border-radius:10px;background:var(--lima);color:var(--carbon);font-style:normal;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;padding:0 5px}
+.bp-t b{display:block;font-size:16px;line-height:1.1}
+.bp-t small{font-size:11px;opacity:.7}
+.bp-go{border:none;border-radius:30px;background:var(--naranja);color:var(--carbon);font-weight:700;font-size:15px;padding:13px 20px;display:flex;align-items:center;gap:6px;white-space:nowrap}
+.bp-go:hover{background:#FF9F2A}
+body.con-barra .pie{padding-bottom:120px}
+@media(max-width:900px){
+  .hero{padding-top:84px}
+  .hero-grid{grid-template-columns:1fr}
+  .hero h1{font-size:clamp(30px,8.4vw,40px)}
+  .hero-sub{font-size:13.5px}
+  .hero .estado{font-size:11.5px}
+  .tc-body{padding:10px 12px 12px}
+  .tc-body b{font-size:21px}
+  .tc-precio strong{font-size:26px}
+  .arma .lonche-box{width:100%}
+}
+@media(max-width:380px){ .tcards{gap:8px} .btn-agregar{font-size:13px} }
+
 @media (prefers-reduced-motion: reduce){
   .lonche-bob,.sombra,.sello svg,.cinta-track,.estado .pt,.bajar span{animation:none}
   .rev{opacity:1;transform:none;transition:none}
@@ -385,50 +459,40 @@ i.ti svg{width:1em;height:1em;display:block}
     <span class="logos"><img id="nav-logo-cc" alt="Chef Chef Harfer"></span>
   </a>
   <nav class="nav-links">
-    <a onclick="irInicio('escenario-paso')">Cómo se hace</a>
-    <a onclick="irInicio('menu')">El lonche</a>
+    <a onclick="irInicio('top')">Lonches</a>
     <a onclick="irInicio('postres')">Postres</a>
     <a onclick="irInicio('bebidas')">Bebidas</a>
     <a onclick="irInicio('horario')">Horario</a>
   </nav>
-  <button class="btn-pedir" onclick="irInicio('menu')"><i class="ti ti-shopping-cart-plus"></i>Pedir ahora</button>
+  <button class="btn-pedir" onclick="irInicio('top')"><i class="ti ti-shopping-cart-plus"></i>Pedir ahora</button>
 </header>
 
 <!-- ================= INICIO (landing) ================= -->
 <main class="view activa" id="v-inicio">
 
-  <!-- ESCENARIO: el lonche se arma mientras bajas -->
-  <section class="escenario" id="escenario">
-    <div class="pin">
-      <div class="capa-roja" id="capa-roja"></div>
-
-      <div class="hero-txt" id="hero-txt">
-        <span class="eyebrow">Chef Chef Harfer · Tepatitlán</span>
-        <h1>El buen lonche<br>empieza <em>aquí.<svg viewBox="0 0 200 20" preserveAspectRatio="none"><path d="M4 14 C 60 2, 140 2, 196 12" fill="none" stroke="#FF8C00" stroke-width="5" stroke-linecap="round"/></svg></em></h1>
-        <p>Nuestro Lonche estilo Gemma: bolillo dorado, pierna de cerdo y salsita de chipotle. Medio bolillo o completo, hecho a mano y llevado hasta donde estés.</p>
-        <div class="hero-acc">
-          <button class="btn-pedir" onclick="irInicio('menu')"><i class="ti ti-shopping-cart-plus"></i>Pedir ahora</button>
-          <a class="btn-out" onclick="irInicio('escenario-paso')">Ver cómo se hace <i class="ti ti-arrow-down"></i></a>
+  <!-- ================= ARRIBA: PRODUCTOS Y PRECIOS DE INMEDIATO ================= -->
+  <section class="hero" id="top">
+    <div class="hero-grid">
+      <div class="hero-col">
+        <div class="hero-cab">
+          <span class="eyebrow">Chef Chef Harfer · Tepatitlán</span>
+          <h1>Lonche estilo Gemma, <em>hasta tu puerta.</em></h1>
+          <p class="hero-sub">Bolillo, pierna de cerdo, salsita de chipotle, aderezo y jalapeños. Elige, agrega y listo.</p>
+          <div class="estado" id="estado-hero"><span class="pt"></span><span></span></div>
         </div>
-        <div class="estado" id="estado-hero"><span class="pt"></span><span></span></div>
+        <div class="tcards" id="tcards"></div>
+        <div class="atajos">
+          <a onclick="irInicio('bebidas')"><i class="ti ti-bottle"></i>Bebidas $30</a>
+          <a onclick="irInicio('postres')"><i class="ti ti-cake"></i>Postres $35 y $45</a>
+          <a id="lnk-wa-hero" target="_blank" rel="noopener"><i class="ti ti-brand-whatsapp"></i>Pedir por WhatsApp</a>
+        </div>
       </div>
 
-      <div class="sello" id="sello">
-        <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60 60 m-46 0 a46 46 0 1 1 92 0 a46 46 0 1 1 -92 0"/></defs>
-          <circle cx="60" cy="60" r="58" fill="#231F20"/>
-          <text font-family="Poppins" font-weight="700" font-size="10.4" letter-spacing="2.4" fill="#F4EDE2"><textPath href="#circ">CHEF CHEF HARFER ✦ HECHO A MANO ✦ TEPA ✦</textPath></text>
-          <circle cx="60" cy="60" r="22" fill="#FF8C00"/><text x="60" y="66" text-anchor="middle" font-family="DM Serif Display" font-size="19" fill="#231F20">$40</text>
-        </svg>
-      </div>
-
-      <div class="s2-txt" id="s2-txt">
-        <span class="eyebrow">Cómo se hace</span>
-        <h2>Hecho con <em>cosas buenas.</em></h2>
-        <p>Bolillo dorado, pierna deshebrada, salsita de chipotle, aderezo de la casa y jalapeños. Nada más, nada menos.</p>
-      </div>
-
-      <div class="lonche-box" id="lonche-box">
-        <div class="lonche-bob">
+      <!-- animación: se arma sola -->
+      <div class="arma" id="arma">
+        <div class="arma-cab"><span class="eyebrow">Así lo armamos</span><button class="arma-rep" onclick="reiniciarArmado()" aria-label="Ver otra vez"><i class="ti ti-refresh"></i></button></div>
+        <div class="lonche-box" id="lonche-box">
+          <div class="lonche-bob">
           <svg viewBox="0 0 600 420" aria-label="Lonche estilo Gemma armándose">
             <defs>
               <radialGradient id="gTop" cx="45%" cy="30%" r="75%"><stop offset="0" stop-color="#F6CF8A"/><stop offset=".55" stop-color="#D8953F"/><stop offset="1" stop-color="#9A5A22"/></radialGradient>
@@ -484,27 +548,39 @@ i.ti svg{width:1em;height:1em;display:block}
               <path d="M240 108 C 228 88, 252 74, 240 52"/><path d="M300 100 C 288 80, 312 64, 300 40"/><path d="M360 108 C 348 88, 372 74, 360 52"/>
             </g>
           </svg>
+          </div>
+          <div class="sombra"></div>
         </div>
-        <div class="sombra"></div>
-
-        <div class="etq izq" data-paso="1" style="top:12%"><b>Bolillo dorado</b><small>Crujiente por fuera, suavecito por dentro.</small></div>
-        <div class="etq der" data-paso="2" style="top:30%"><b>Pierna de cerdo</b><small>Deshebrada y bien sazonada, generosa.</small></div>
-        <div class="etq izq" data-paso="3" style="top:58%"><b>Salsita de chipotle</b><small>Para bañarlo al momento.</small></div>
-        <div class="etq der" data-paso="4" style="top:62%"><b>Aderezo de la casa</b><small>Cremosito, nuestra receta.</small></div>
-        <div class="etq der" data-paso="5" style="top:-2%"><b>Jalapeños en trocitos</b><small>El toque que pica rico.</small></div>
+        <div class="arma-pie">
+          <div class="paso-cap" id="paso-cap"><b></b><small></small></div>
+          <div class="puntos" id="puntos"><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
       </div>
-
-      <div class="paso-cap" id="paso-cap"><b></b><small></small></div>
-      <div class="puntos" id="puntos"><i></i><i></i><i></i><i></i><i></i></div>
-      <div class="bajar" id="bajar">Desliza<span></span></div>
     </div>
-    <div id="escenario-paso" style="position:absolute;top:150vh"></div>
   </section>
 
   <!-- cinta -->
   <div class="cinta" aria-hidden="true"><div class="cinta-track" id="cinta"></div></div>
 
-  <!-- PRODUCTO -->
+  <!-- BEBIDAS -->
+  <section class="seccion" id="bebidas">
+    <div class="sec-cab">
+      <div><span class="eyebrow">Para acompañar</span><h2>Bebidas <em>bien frías.</em></h2></div>
+      <p>Agua gasificada de sabor, 503 ml.</p>
+    </div>
+    <div class="postres" id="g-bebidas"></div>
+  </section>
+
+  <!-- POSTRES -->
+  <section class="seccion" id="postres" style="padding-top:0">
+    <div class="sec-cab">
+      <div><span class="eyebrow">Para después</span><h2>¿Algo <em>dulce?</em></h2></div>
+      <p>Agrega una rebanada. Llega junto con tu lonche.</p>
+    </div>
+    <div class="postres" id="g-postres"></div>
+  </section>
+
+  <!-- EL LONCHE (foto real) -->
   <section class="oscura" id="menu">
     <div class="oscura-grid">
       <div class="foto-wrap rev"><img id="foto-lonche" alt="Lonche estilo Gemma bañado en salsita de chipotle con aderezo y jalapeños"><span class="chip">El favorito de la casa</span></div>
@@ -513,36 +589,9 @@ i.ti svg{width:1em;height:1em;display:block}
         <h2 class="rev d1">Tu próximo<br><em>gran lonche.</em></h2>
         <p class="desc rev d2" id="lonche-desc"></p>
         <ul class="incluye rev d2" id="lonche-incluye"></ul>
-        <div class="tamanos rev d3" id="tamanos"></div>
-        <div class="tarjeta-prod rev d3">
-          <div class="mini"><img id="mini-lonche" alt=""></div>
-          <div class="tp-info"><b id="lonche-nom"></b><span id="lonche-sub"></span></div>
-          <div class="tp-precio" id="lonche-precio"></div>
-        </div>
-        <div class="tp-acc rev d3">
-          <div class="cant"><button onclick="heroCant(-1)" aria-label="Menos"><i class="ti ti-minus"></i></button><span id="hero-cant">1</span><button onclick="heroCant(1)" aria-label="Más"><i class="ti ti-plus"></i></button></div>
-          <button class="btn-grande" id="hero-btn" onclick="heroAgregar()"></button>
-        </div>
-        <div class="en-pedido" id="hero-encar"></div>
+        <button class="btn-grande rev d3" style="max-width:340px" onclick="irInicio('top')"><i class="ti ti-shopping-cart-plus"></i>Elegir mi lonche</button>
       </div>
     </div>
-  </section>
-
-  <!-- POSTRES -->
-  <section class="seccion" id="postres">
-    <div class="sec-cab">
-      <div><span class="eyebrow rev">Para después</span><h2 class="rev d1">¿Algo <em>dulce?</em></h2></div>
-      <p class="rev d2">Agrega una rebanada a tu pedido. Llega junto con tu lonche.</p>
-    </div>
-    <div class="postres" id="g-postres"></div>
-  </section>
-
-  <section class="seccion" id="bebidas" style="padding-top:0">
-    <div class="sec-cab">
-      <div><span class="eyebrow rev">Para acompañar</span><h2 class="rev d1">Bebidas <em>bien frías.</em></h2></div>
-      <p class="rev d2">Agua gasificada de sabor, 503 ml. Para que tu lonche quede completo.</p>
-    </div>
-    <div class="postres" id="g-bebidas"></div>
   </section>
 
   <!-- HORARIO -->
@@ -584,7 +633,7 @@ i.ti svg{width:1em;height:1em;display:block}
 <section class="view" id="v-checkout">
   <div class="pagina">
     <div class="pag-cab">
-      <button class="btn-atras" onclick="irInicio('menu')"><i class="ti ti-arrow-left"></i>Volver</button>
+      <button class="btn-atras" onclick="irInicio('top')"><i class="ti ti-arrow-left"></i>Volver</button>
       <div><h2>Finalizar pedido</h2><p>Sin crear cuenta. Solo tus datos y listo.</p></div>
     </div>
 
@@ -673,6 +722,11 @@ i.ti svg{width:1em;height:1em;display:block}
   </div>
 </section>
 
+<!-- barra inferior: aparece al agregar algo -->
+<div class="barra-pedido" id="barra">
+  <button class="bp-info" onclick="abrirCarrito()"><span class="bp-ico"><i class="ti ti-shopping-cart"></i><em id="bp-n">0</em></span><span class="bp-t"><b id="bp-total">$0</b><small id="bp-txt">ver pedido</small></span></button>
+  <button class="bp-go" onclick="irA('checkout')">Pedir ahora<i class="ti ti-arrow-right"></i></button>
+</div>
 <!-- botón flotante del carrito -->
 <button class="fab" id="fab" onclick="abrirCarrito()" aria-label="Ver mi pedido"><i class="ti ti-shopping-cart"></i><span class="fab-badge" id="badge">0</span></button>
 
@@ -770,12 +824,8 @@ var CONFIG = {
     // Postres (fotos de ejemplo de Pexels, libres para uso comercial; cámbialas por las tuyas)
     { id: 'PO-01', cat: 'postre', nombre: 'Chocoflan', precio: 35, activo: true, desc: 'Rebanada',
       img: 'https://images.pexels.com/photos/34474034/pexels-photo-34474034.jpeg?auto=compress&cs=tinysrgb&w=600' },
-    { id: 'PO-02', cat: 'postre', nombre: 'Pastel de queso con frambuesa', precio: 40, activo: true, desc: 'Rebanada',
-      img: 'https://images.pexels.com/photos/3323686/pexels-photo-3323686.jpeg?auto=compress&cs=tinysrgb&w=600' },
     { id: 'PO-03', cat: 'postre', nombre: 'Pastel Matilda de chocolate', precio: 45, activo: true, desc: 'Rebanada',
       img: 'https://images.pexels.com/photos/30699756/pexels-photo-30699756.jpeg?auto=compress&cs=tinysrgb&w=600' },
-    { id: 'PO-04', cat: 'postre', nombre: 'Pastel de queso con chispas de chocolate', precio: 40, activo: true, desc: 'Rebanada',
-      img: 'https://images.pexels.com/photos/13922385/pexels-photo-13922385.jpeg?auto=compress&cs=tinysrgb&w=600' },
 
     // Bebidas: agua gasificada de sabor. Pon activo:false a la que se te acabe.
     { id: 'BE-01', cat: 'bebida', nombre: 'Mango naranja',    precio: 30, activo: true, desc: 'Agua gasificada · 503 ml', img: BEB_MANGO },
@@ -833,27 +883,26 @@ function irA(v){
   document.querySelectorAll('.view').forEach(function(s){ s.classList.remove('activa'); });
   $('v-'+v).classList.add('activa');
   vistaActual = v;
-  $('fab').style.display = (v==='inicio') ? 'flex' : 'none';
+  actualizarBadge();
   window.scrollTo(0,0);
   if(v==='checkout') prepararCheckout();
-  if(v==='inicio') requestAnimationFrame(animarEscenario);
 }
 function irInicio(ancla){
   if(vistaActual!=='inicio') irA('inicio');
   if(ancla==='top'){ window.scrollTo({top:0,behavior:'smooth'}); return; }
-  setTimeout(function(){ var el=$(ancla); if(el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - (ancla==='escenario-paso'?0:70), behavior:'smooth' }); }, 30);
+  setTimeout(function(){ var el=$(ancla); if(el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 80, behavior:'smooth' }); }, 30);
 }
 
 /* =====================================================================
-   ESCENARIO ANIMADO: el lonche se arma con el scroll
+   ANIMACIÓN: el lonche se arma solo (sin tener que hacer scroll)
    ===================================================================== */
 var PASOS = [
-  null,
+  ['Bolillo dorado','Crujiente por fuera, suavecito por dentro.'],
   ['Bolillo dorado','Crujiente por fuera, suavecito por dentro.'],
   ['Pierna de cerdo','Deshebrada y bien sazonada, generosa.'],
   ['Salsita de chipotle','Para bañarlo al momento.'],
   ['Aderezo de la casa','Cremosito, nuestra receta.'],
-  ['Jalapeños en trocitos','El toque que pica rico.']
+  ['Jalapeños en trocitos','El toque que pica rico. ¡Listo!']
 ];
 var JALAS = [[262,150,-20],[292,140,15],[322,148,-8],[278,170,30],[308,166,-25],[338,170,12],[250,176,8],[350,154,-30],[300,186,20],[230,164,-15],[368,178,25],[284,124,5]];
 function crearJalapenos(){
@@ -867,89 +916,57 @@ function crearJalapenos(){
   });
   g.innerHTML = html;
 }
-var tick = false, ultimoPaso = -1;
-function animarEscenario(){
-  tick = false;
-  if(vistaActual!=='inicio') return;
-  var esc_ = $('escenario'), r = esc_.getBoundingClientRect();
-  var total = esc_.offsetHeight - window.innerHeight;
-  var p = clamp(-r.top/total, 0, 1);
-  var vw = window.innerWidth, vh = window.innerHeight, movil = vw <= 900;
-
-  // capa roja que sube (como el video)
-  var w = ease(seg(p,.05,.19));
-  $('capa-roja').style.clipPath = 'inset('+((1-w)*100).toFixed(2)+'% 0 0 0)';
-  $('nav').style.background = w>.5 ? 'rgba(244,237,226,.94)' : '';
-
-  // textos
-  var h = seg(p,.02,.12);
-  $('hero-txt').style.opacity = 1-h;
-  $('hero-txt').style.translate = '0 '+(-70*h)+'px';
-  $('hero-txt').style.pointerEvents = h>.5 ? 'none' : '';
-  $('sello').style.opacity = 1-seg(p,.02,.08);
-  $('bajar').style.opacity = 1-seg(p,0,.04);
-  var t2 = ease(seg(p,.15,.23)) * (1-seg(p,.97,1));
-  $('s2-txt').style.opacity = t2;
-  $('s2-txt').style.transform = 'translateY('+((1-ease(seg(p,.15,.23)))*40)+'px)';
-
-  // posición del lonche: flota a la derecha → cae al centro
-  var box = $('lonche-box'), bw = box.offsetWidth, bh = bw*420/600;
-  var m = ease(seg(p,.05,.22));
-  var x0 = movil ? vw*.5 : vw*.70, y0 = movil ? vh*.72 : vh*.54, s0 = movil ? .82 : .9;
-  var x1 = vw*.5, y1 = movil ? vh*.58 : vh*.62, s1 = 1;
-  if(!movil && vh < 760){ y1 = vh*.64; s1 = .9; }
-  var x = lerp(x0,x1,m), y = lerp(y0,y1,m), sc = lerp(s0,s1,m);
-  var rot = lerp(-9, 0, m) + Math.sin(m*Math.PI)*-14;
-  box.style.transform = 'translate('+(x-bw/2).toFixed(1)+'px,'+(y-bh/2).toFixed(1)+'px) scale('+sc.toFixed(3)+') rotate('+rot.toFixed(2)+'deg)';
-
-  // se abre → pierna → se cierra
-  var abre = ease(seg(p,.24,.33)) - ease(seg(p,.45,.53));
+// p va de 0 (bolillo entero) a 1 (lonche terminado)
+var ultimoPaso = -1;
+function pintarLonche(p){
+  var abre = ease(seg(p,.04,.16)) - ease(seg(p,.32,.42));
   $('tapa').setAttribute('transform','translate(0 '+(-110*abre).toFixed(1)+') rotate('+(-9*abre).toFixed(2)+' 300 228)');
-  var pi = ease(seg(p,.33,.43));
+  var pi = ease(seg(p,.16,.30));
   $('pierna').setAttribute('opacity', pi.toFixed(3));
   $('pierna').setAttribute('transform','translate(300 222) scale('+(.4+.6*pi).toFixed(3)+') translate(-300 -222) translate(0 '+(-40*(1-pi)).toFixed(1)+')');
-
-  // charola + salsita
-  var ch = ease(seg(p,.52,.58));
+  var ch = ease(seg(p,.40,.47));
   $('charola').setAttribute('opacity', ch.toFixed(3));
   $('charola').setAttribute('transform','translate(0 '+(30*(1-ch)).toFixed(1)+')');
-  var sa = seg(p,.56,.69);
-  $('salsa-rect').setAttribute('height', (sa*210).toFixed(1));
-  var po = ease(seg(p,.62,.71));
+  $('salsa-rect').setAttribute('height', (seg(p,.46,.62)*210).toFixed(1));
+  var po = ease(seg(p,.53,.64));
   $('charco').setAttribute('transform','translate(300 292) scale('+po.toFixed(3)+' 1) translate(-300 -292)');
-
-  // aderezo
-  $('aderezo').setAttribute('stroke-dashoffset', (1-seg(p,.70,.81)).toFixed(4));
-
-  // jalapeños
+  $('aderezo').setAttribute('stroke-dashoffset', (1-seg(p,.64,.78)).toFixed(4));
   document.querySelectorAll('#jalapenos .jala').forEach(function(j,i){
-    var t = ease(seg(p,.81+i*.009,.85+i*.009));
-    var jx=+j.dataset.x, jy=+j.dataset.y, jr=+j.dataset.r;
+    var t = ease(seg(p,.78+i*.012,.83+i*.012));
     j.setAttribute('opacity', t.toFixed(3));
-    j.setAttribute('transform','translate('+jx+' '+(jy-180*(1-t)).toFixed(1)+') rotate('+(jr+180*(1-t)).toFixed(1)+')');
+    j.setAttribute('transform','translate('+j.dataset.x+' '+(+j.dataset.y-180*(1-t)).toFixed(1)+') rotate('+(+j.dataset.r+180*(1-t)).toFixed(1)+')');
   });
-  $('vapor').setAttribute('opacity', seg(p,.92,.97).toFixed(3));
+  $('vapor').setAttribute('opacity', seg(p,.94,1).toFixed(3));
 
-  // paso actual (etiquetas, puntos y leyenda)
-  var paso = p<.24?0 : p<.45?1 : p<.56?2 : p<.70?3 : p<.81?4 : 5;
+  var paso = p<.16?1 : p<.44?2 : p<.64?3 : p<.78?4 : 5;
   if(paso !== ultimoPaso){
     ultimoPaso = paso;
-    document.querySelectorAll('.etq').forEach(function(e){ e.classList.toggle('ver', +e.dataset.paso <= paso); });
     document.querySelectorAll('#puntos i').forEach(function(d,i){ d.classList.toggle('on', i < paso); });
-    $('puntos').style.opacity = paso ? 1 : 0;
     var cap = $('paso-cap');
-    cap.style.opacity = paso ? 1 : 0;
-    if(paso){ cap.querySelector('b').textContent = PASOS[paso][0]; cap.querySelector('small').textContent = PASOS[paso][1]; }
+    cap.querySelector('b').textContent = PASOS[paso][0];
+    cap.querySelector('small').textContent = PASOS[paso][1];
+    cap.classList.remove('cambia'); void cap.offsetWidth; cap.classList.add('cambia');
   }
-  animarFoto();
 }
+var ARMA = { dur: 9000, espera: 3000, t0: 0, visible: true, corriendo: false };
+function cicloArmado(ts){
+  if(!ARMA.t0) ARMA.t0 = ts;
+  var t = ts - ARMA.t0, total = ARMA.dur + ARMA.espera;
+  if(t > total){ ARMA.t0 = ts; t = 0; }
+  pintarLonche(clamp(t / ARMA.dur, 0, 1));
+  var box = $('lonche-box');
+  box.style.opacity = t > total - 400 ? Math.max(0, (total - t) / 400) : (t < 300 ? t / 300 : 1);
+  if(ARMA.visible && vistaActual==='inicio') requestAnimationFrame(cicloArmado);
+  else ARMA.corriendo = false;
+}
+function arrancarArmado(){ if(!ARMA.corriendo){ ARMA.corriendo = true; requestAnimationFrame(cicloArmado); } }
+function reiniciarArmado(){ ARMA.t0 = 0; arrancarArmado(); }
 function animarFoto(){
-  var img = $('foto-lonche'); if(!img) return;
+  var img = $('foto-lonche'); if(!img || vistaActual!=='inicio') return;
   var r = img.parentNode.getBoundingClientRect(), vh = window.innerHeight;
   var t = clamp(1 - (r.top + r.height*.5) / (vh + r.height*.5), 0, 1);
   img.style.transform = 'scale('+(1.18 - .18*ease(clamp(t*1.6,0,1))).toFixed(3)+')';
 }
-function pedirFrame(){ if(!tick){ tick = true; requestAnimationFrame(animarEscenario); } }
 
 /* ============ PRODUCTOS ============ */
 function activos(cat){ return CONFIG.productos.filter(function(p){ return p.activo !== false && (!cat || p.cat===cat); }); }
@@ -957,54 +974,40 @@ function buscarProducto(id){ return CONFIG.productos.find(function(x){ return x.
 function cantidadEnCarrito(id){ return carrito[id] ? carrito[id].cantidad : 0; }
 function textoEnvio(){ return CONFIG.envio > 0 ? '+ '+dinero(CONFIG.envio)+' de envío' : '+ envío'; }
 
-var tamSel = null, heroN = 1;
-function elegirTam(id){ tamSel = id; pintarHero(); }
-function heroCant(d){ heroN = clamp(heroN+d, 1, 50); pintarHero(); }
-function heroAgregar(){ var p = buscarProducto(tamSel); if(!p) return; agregar(p, heroN); heroN = 1; pintarHero(); }
-function pintarHero(){
+// Botón "Agregar" que se vuelve − 1 + al tocarlo
+function controlHTML(id){
+  var n = cantidadEnCarrito(id), i = esc(id);
+  if(!n) return '<button class="btn-agregar" onclick="agregar(buscarProducto(\''+i+'\'),1)"><i class="ti ti-plus"></i>Agregar</button>';
+  return '<div class="stepper"><button onclick="cambiarCant(\''+i+'\',-1)" aria-label="Quitar uno"><i class="ti ti-minus"></i></button>'+
+    '<span>'+n+'</span><button onclick="cambiarCant(\''+i+'\',1)" aria-label="Agregar otro"><i class="ti ti-plus"></i></button></div>';
+}
+function renderTamanos(){
   var ls = activos('lonche');
-  if(!ls.length) return;
-  if(!tamSel || !ls.some(function(p){ return p.id===tamSel; })) tamSel = ls[0].id;
-  var p = buscarProducto(tamSel);
-  $('tamanos').innerHTML = ls.map(function(x,i){
-    var medio = i===0 && ls.length>1;
-    return '<button class="tam'+(x.id===tamSel?' sel':'')+'" onclick="elegirTam(\''+esc(x.id)+'\')">'+
-      '<svg class="medio" viewBox="0 0 34 16"><path d="M2 12 C4 3, 30 3, 32 12 Z" fill="none" stroke="currentColor" stroke-width="1.6" opacity=".55"/>'+
-      (medio ? '<path d="M2 12 C4 3, 17 2.5, 17 3 L17 12 Z" fill="currentColor" opacity=".55"/>' : '<path d="M2 12 C4 3, 30 3, 32 12 Z" fill="currentColor" opacity=".55"/>')+'</svg>'+
-      '<b>'+esc(x.tam||x.nombre)+'</b><small>'+esc(x.sub||'')+'</small><strong>'+dinero(x.precio)+' <span>'+textoEnvio()+'</span></strong></button>';
+  $('tcards').innerHTML = ls.map(function(x,i){
+    return '<div class="tcard">'+
+      '<div class="tc-img">'+imgHTML(x.img, x.nombre)+(i===ls.length-1 && ls.length>1 ? '<span class="tc-tag">Más llenador</span>' : '')+'</div>'+
+      '<div class="tc-body"><b>'+esc(x.tam||x.nombre)+'</b><small>'+esc(x.sub||'')+'</small>'+
+      '<div class="tc-precio"><strong>'+dinero(x.precio)+'</strong><span>'+textoEnvio()+'</span></div>'+
+      controlHTML(x.id)+'</div></div>';
   }).join('');
-  var foto = p.img || CONFIG.lonche.img;
-  if($('foto-lonche').getAttribute('src') !== foto){
-    var fl = $('foto-lonche'); fl.style.opacity = 0;
-    setTimeout(function(){ fl.src = foto; fl.style.opacity = 1; }, fl.getAttribute('src') ? 220 : 0);
-    $('mini-lonche').src = foto;
-  }
-  $('lonche-nom').textContent = p.nombre;
-  $('lonche-sub').textContent = (p.sub ? p.sub+' · ' : '') + 'entrega en '+CONFIG.entregaTexto;
-  $('lonche-precio').textContent = dinero(p.precio);
-  $('hero-cant').textContent = heroN;
-  $('hero-btn').innerHTML = '<i class="ti ti-shopping-cart-plus"></i>Agregar · '+dinero(p.precio*heroN);
-  var n = ls.map(function(x){ var c = cantidadEnCarrito(x.id); return c ? c+' '+(x.tam||x.nombre).toLowerCase()+(c>1?'s':'') : ''; }).filter(Boolean);
-  $('hero-encar').textContent = n.length ? '✓ Llevas '+n.join(' y ')+' en tu pedido' : '';
 }
 function renderLonche(){
-  var l = CONFIG.lonche, ls = activos('lonche');
-  $('menu').style.display = ls.length ? '' : 'none';
-  if(!ls.length) return;
+  var l = CONFIG.lonche, gr = buscarProducto('LG-GR');
+  var foto = (gr && gr.img) || l.img;
+  if($('foto-lonche').getAttribute('src') !== foto) $('foto-lonche').src = foto;
   $('lonche-desc').textContent = l.desc || '';
   $('lonche-incluye').innerHTML = (l.incluye||[]).map(function(x){ return '<li><i class="ti ti-circle-check"></i>'+esc(x)+'</li>'; }).join('');
-  pintarHero();
+  renderTamanos();
 }
-var PH_BEBIDA = '<svg viewBox="0 0 60 100" width="34%" style="max-height:70%"><path d="M24 4h12v10c0 4 8 8 8 18v58a6 6 0 0 1-6 6H22a6 6 0 0 1-6-6V32c0-10 8-14 8-18z" fill="#FBEDE8" stroke="#B83A24" stroke-width="3"/><rect x="16" y="44" width="28" height="22" fill="#B83A24"/><text x="30" y="59" text-anchor="middle" font-family="DM Serif Display" font-size="9" fill="#F4EDE2">KS</text></svg>';
+var PH_BEBIDA = '<svg viewBox="0 0 60 100" width="34%" style="max-height:70%"><path d="M24 4h12v10c0 4 8 8 8 18v58a6 6 0 0 1-6 6H22a6 6 0 0 1-6-6V32c0-10 8-14 8-18z" fill="#FBEDE8" stroke="#B83A24" stroke-width="3"/><rect x="16" y="44" width="28" height="22" fill="#B83A24"/></svg>';
 function renderLista(cat, contId, secId){
   var ps = activos(cat);
   $(secId).style.display = ps.length ? '' : 'none';
   $(contId).innerHTML = ps.map(function(x){
-    var n = cantidadEnCarrito(x.id);
     var img = x.img ? imgHTML(x.img, x.nombre) : '<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:#EAE0CF">'+(cat==='bebida'?PH_BEBIDA:'✦')+'</div>';
-    return '<div class="postre rev in'+(cat==='bebida'?' bebida':'')+'"><div class="postre-img">'+img+(n?'<span class="badge-n">'+n+' en tu pedido</span>':'')+'</div>'+
+    return '<div class="postre'+(cat==='bebida'?' bebida':'')+'"><div class="postre-img">'+img+'</div>'+
       '<div class="postre-txt"><b>'+esc(x.nombre)+'</b><span>'+esc(x.desc||'')+'</span>'+
-      '<div class="postre-pie"><strong>'+dinero(x.precio)+'</strong><button class="mas" aria-label="Agregar '+esc(x.nombre)+'" onclick="agregar(buscarProducto(\''+esc(x.id)+'\'),1)"><i class="ti ti-plus"></i></button></div></div></div>';
+      '<div class="postre-pie"><strong>'+dinero(x.precio)+'</strong></div>'+controlHTML(x.id)+'</div></div>';
   }).join('');
 }
 function renderInfo(){
@@ -1019,7 +1022,7 @@ function pintarEstados(){
   var ab = abiertoAhora(), sig = siguienteApertura();
   ['estado-hero','estado-hor'].forEach(function(id){
     var el=$(id); el.classList.toggle('cerrado', !ab);
-    el.lastElementChild.textContent = ab ? 'Abierto ahora · entrega en '+CONFIG.entregaTexto : 'Cerrado ahora · abrimos '+sig;
+    el.lastElementChild.textContent = ab ? 'Abierto ahora · entrega en '+CONFIG.entregaTexto : 'Cerrado ahora · abrimos '+sig+' (puedes dejar tu pedido armado)';
   });
 }
 function diasTexto(arr){
@@ -1036,8 +1039,7 @@ function agregar(p, cant){
   if(carrito[p.id]) carrito[p.id].cantidad += cant;
   else carrito[p.id] = { id:p.id, cat:p.cat, nombre:p.nombre, sub:p.sub||p.desc||'', img:p.img, precio:p.precio, cantidad:cant };
   guardarCarrito(); actualizarBadge(); renderTodo();
-  var f=$('fab'); f.classList.remove('salta'); void f.offsetWidth; f.classList.add('salta');
-  toast('Agregado: '+p.nombre, 'ok');
+  var f=$('barra'); f.classList.remove('salta'); void f.offsetWidth; f.classList.add('salta');
 }
 function cambiarCant(key,d){
   if(!carrito[key]) return;
@@ -1056,12 +1058,20 @@ function subtotal(){ return items().reduce(function(s,i){ return s + i.precio*i.
 function totalProductos(){ var s=subtotal(); return descuento>0 ? Math.round(s*(1-descuento/100)) : s; }
 function total(){ return totalProductos() + (CONFIG.envio>0 ? CONFIG.envio : 0); }
 function numPiezas(){ return items().reduce(function(s,i){ return s+i.cantidad; }, 0); }
-function actualizarBadge(){ var n = numPiezas(), b = $('badge'); b.textContent = n; b.style.display = n ? 'flex' : 'none'; }
+function actualizarBadge(){
+  var n = numPiezas(), bar = $('barra');
+  $('bp-n').textContent = n;
+  $('bp-total').textContent = dinero(total()) + (CONFIG.envio>0 ? '' : ' + envío');
+  $('bp-txt').textContent = n===1 ? '1 producto · ver pedido' : n+' productos · ver pedido';
+  var ver = n>0 && vistaActual==='inicio';
+  bar.classList.toggle('ver', ver);
+  document.body.classList.toggle('con-barra', ver);
+}
 function filaEnvioHTML(){ return '<div class="res-fila"><span>Envío</span><span>'+(CONFIG.envio>0 ? dinero(CONFIG.envio) : 'Se confirma por WhatsApp')+'</span></div>'; }
 function renderCarrito(){
   var its = items();
   if(!its.length){
-    $('car-lista').innerHTML = '<div class="vacio"><i class="ti ti-shopping-cart" style="font-size:40px;color:var(--borde)"></i><br><br>Tu pedido está vacío.<br><button class="btn-sec" style="max-width:220px;margin:14px auto 0" onclick="cerrarHojas();irInicio(\'menu\')">Ver el lonche</button></div>';
+    $('car-lista').innerHTML = '<div class="vacio"><i class="ti ti-shopping-cart" style="font-size:40px;color:var(--borde)"></i><br><br>Tu pedido está vacío.<br><button class="btn-sec" style="max-width:220px;margin:14px auto 0" onclick="cerrarHojas();irInicio(\'top\')">Ver el lonche</button></div>';
     $('car-pie').style.display='none'; return;
   }
   $('car-pie').style.display='block';
@@ -1393,7 +1403,7 @@ async function cambiarEstado(id, estado){
 }
 
 /* ============ ÍCONOS ============ */
-var ICONOS = {"plus":"<path d=\"M12 5v14M5 12h14\"/>","minus":"<path d=\"M5 12h14\"/>","x":"<path d=\"M18 6 6 18M6 6l12 12\"/>","check":"<path d=\"m5 12 5 5L20 7\"/>","lock":"<rect x=\"5\" y=\"11\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 11V7a4 4 0 0 1 8 0v4\"/>","arrow-left":"<path d=\"M5 12h14M5 12l6 6M5 12l6-6\"/>","arrow-right":"<path d=\"M5 12h14M13 18l6-6M13 6l6 6\"/>","arrow-down":"<path d=\"M12 5v14M6 13l6 6 6-6\"/>","shopping-cart":"<circle cx=\"6\" cy=\"19\" r=\"2\"/><circle cx=\"17\" cy=\"19\" r=\"2\"/><path d=\"M17 17H6V3H4\"/><path d=\"m6 5 14 1-1 7H6\"/>","shopping-cart-plus":"<circle cx=\"6\" cy=\"19\" r=\"2\"/><circle cx=\"17\" cy=\"19\" r=\"2\"/><path d=\"M17 17H6V3H4\"/><path d=\"M6 5h6M19 7v6H6\"/><path d=\"M16 3v6M13 6h6\"/>","brand-whatsapp":"<path d=\"m3 21 1.65-3.8a9 9 0 1 1 3.4 2.9L3 21\"/><path d=\"M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1\"/>","map-pin":"<circle cx=\"12\" cy=\"11\" r=\"3\"/><path d=\"m17.66 16.66-4.25 4.24a2 2 0 0 1-2.83 0l-4.24-4.24a8 8 0 1 1 11.32 0z\"/>","credit-card":"<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"3\"/><path d=\"M3 10h18M7 15h.01M11 15h2\"/>","circle-check":"<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"m9 12 2 2 4-4\"/>","wallet":"<path d=\"M17 8V5a1 1 0 0 0-1-1H6a2 2 0 0 0 0 4h12a1 1 0 0 1 1 1v3m0 4v3a1 1 0 0 1-1 1H6a2 2 0 0 1-2-2V6\"/><path d=\"M20 12v4h-4a2 2 0 0 1 0-4h4\"/>","user":"<circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2\"/>","truck-delivery":"<circle cx=\"7\" cy=\"17\" r=\"2\"/><circle cx=\"17\" cy=\"17\" r=\"2\"/><path d=\"M5 17H3v-4M2 5h11v12m-4 0h6m4 0h2v-6h-8m0-5h5l3 5\"/>","trash":"<path d=\"M4 7h16M10 11v6M14 11v6M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2l1-12M9 7V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3\"/>","shield-check":"<path d=\"M12 3a12 12 0 0 0 8.5 3A12 12 0 0 1 12 21 12 12 0 0 1 3.5 6 12 12 0 0 0 12 3\"/><path d=\"m9 12 2 2 4-4\"/>","receipt":"<path d=\"M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-3-2-2 2-2-2-2 2-2-2-3 2M9 7h6M9 11h6M13 15h2\"/>","logout":"<path d=\"M14 8V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h7a2 2 0 0 0 2-2v-2M9 12h12l-3-3M18 15l3-3\"/>","cash":"<rect x=\"7\" y=\"9\" width=\"14\" height=\"10\" rx=\"2\"/><circle cx=\"14\" cy=\"14\" r=\"2\"/><path d=\"M17 9V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2\"/>","brand-instagram":"<rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"4\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M16.5 7.5v.01\"/>","brand-facebook":"<path d=\"M7 10v4h3v7h4v-7h3l1-4h-4V8a1 1 0 0 1 1-1h3V3h-3a5 5 0 0 0-5 5v2H7\"/>","clock":"<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 3\"/>"};
+var ICONOS = {"plus":"<path d=\"M12 5v14M5 12h14\"/>","minus":"<path d=\"M5 12h14\"/>","x":"<path d=\"M18 6 6 18M6 6l12 12\"/>","check":"<path d=\"m5 12 5 5L20 7\"/>","lock":"<rect x=\"5\" y=\"11\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 11V7a4 4 0 0 1 8 0v4\"/>","arrow-left":"<path d=\"M5 12h14M5 12l6 6M5 12l6-6\"/>","arrow-right":"<path d=\"M5 12h14M13 18l6-6M13 6l6 6\"/>","arrow-down":"<path d=\"M12 5v14M6 13l6 6 6-6\"/>","shopping-cart":"<circle cx=\"6\" cy=\"19\" r=\"2\"/><circle cx=\"17\" cy=\"19\" r=\"2\"/><path d=\"M17 17H6V3H4\"/><path d=\"m6 5 14 1-1 7H6\"/>","shopping-cart-plus":"<circle cx=\"6\" cy=\"19\" r=\"2\"/><circle cx=\"17\" cy=\"19\" r=\"2\"/><path d=\"M17 17H6V3H4\"/><path d=\"M6 5h6M19 7v6H6\"/><path d=\"M16 3v6M13 6h6\"/>","brand-whatsapp":"<path d=\"m3 21 1.65-3.8a9 9 0 1 1 3.4 2.9L3 21\"/><path d=\"M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1\"/>","map-pin":"<circle cx=\"12\" cy=\"11\" r=\"3\"/><path d=\"m17.66 16.66-4.25 4.24a2 2 0 0 1-2.83 0l-4.24-4.24a8 8 0 1 1 11.32 0z\"/>","credit-card":"<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"3\"/><path d=\"M3 10h18M7 15h.01M11 15h2\"/>","circle-check":"<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"m9 12 2 2 4-4\"/>","wallet":"<path d=\"M17 8V5a1 1 0 0 0-1-1H6a2 2 0 0 0 0 4h12a1 1 0 0 1 1 1v3m0 4v3a1 1 0 0 1-1 1H6a2 2 0 0 1-2-2V6\"/><path d=\"M20 12v4h-4a2 2 0 0 1 0-4h4\"/>","user":"<circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2\"/>","truck-delivery":"<circle cx=\"7\" cy=\"17\" r=\"2\"/><circle cx=\"17\" cy=\"17\" r=\"2\"/><path d=\"M5 17H3v-4M2 5h11v12m-4 0h6m4 0h2v-6h-8m0-5h5l3 5\"/>","trash":"<path d=\"M4 7h16M10 11v6M14 11v6M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2l1-12M9 7V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3\"/>","shield-check":"<path d=\"M12 3a12 12 0 0 0 8.5 3A12 12 0 0 1 12 21 12 12 0 0 1 3.5 6 12 12 0 0 0 12 3\"/><path d=\"m9 12 2 2 4-4\"/>","receipt":"<path d=\"M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-3-2-2 2-2-2-2 2-2-2-3 2M9 7h6M9 11h6M13 15h2\"/>","logout":"<path d=\"M14 8V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h7a2 2 0 0 0 2-2v-2M9 12h12l-3-3M18 15l3-3\"/>","cash":"<rect x=\"7\" y=\"9\" width=\"14\" height=\"10\" rx=\"2\"/><circle cx=\"14\" cy=\"14\" r=\"2\"/><path d=\"M17 9V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2\"/>","brand-instagram":"<rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"4\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M16.5 7.5v.01\"/>","brand-facebook":"<path d=\"M7 10v4h3v7h4v-7h3l1-4h-4V8a1 1 0 0 1 1-1h3V3h-3a5 5 0 0 0-5 5v2H7\"/>","clock":"<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 3\"/>","bottle":"<path d=\"M10 3h4v3c0 1 2 2 2 5v8a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-8c0-3 2-4 2-5V3zM8 13h8\"/>","refresh":"<path d=\"M20 11A8 8 0 0 0 5 8M4 4v4h4M4 13a8 8 0 0 0 15 3M20 20v-4h-4\"/>","cake":"<path d=\"M3 20h18v-8a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v8zM3 14.8c.9.3 2 .3 3-.3 1.7-1 3.3-1 5 0s3.3 1 5 0c1-.6 2.1-.6 3-.3M12 4l1.5 2.5a1.5 1.5 0 1 1-3 0L12 4z\"/>"};
 function pintarIconos(){
   document.querySelectorAll('i.ti:not([data-ok])').forEach(function(el){
     var m = (el.className.match(/ti-([a-z0-9-]+)/)||[])[1], d = ICONOS[m];
@@ -1428,9 +1438,13 @@ window.addEventListener('DOMContentLoaded', function(){
   var io = new IntersectionObserver(function(ents){ ents.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold:.15 });
   document.querySelectorAll('.rev:not(.in)').forEach(function(el){ io.observe(el); });
 
-  window.addEventListener('scroll', pedirFrame, { passive:true });
-  window.addEventListener('resize', pedirFrame);
-  animarEscenario();
+  $('lnk-wa-hero').href = 'https://wa.me/'+CONFIG.whatsapp+'?text='+encodeURIComponent('Hola Chef Chef Harfer, quiero hacer un pedido.');
+  window.addEventListener('scroll', function(){ requestAnimationFrame(animarFoto); }, { passive:true });
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){ pintarLonche(1); }
+  else {
+    new IntersectionObserver(function(e){ ARMA.visible = e[0].isIntersecting; if(ARMA.visible) arrancarArmado(); }, { threshold:.1 }).observe($('arma'));
+    arrancarArmado();
+  }
 
   revisarRutaAdmin();
   window.addEventListener('hashchange', revisarRutaAdmin);
